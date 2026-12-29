@@ -1,0 +1,29 @@
+workflow: project-handoff
+
+steps:
+  - id: import
+    skill: doc2wiki
+    with:
+      docs: docs
+
+  - id: inspect
+    skill: wikidoctor
+    depends_on: [import]
+
+  - id: analyze
+    skill: code-analysis
+    depends_on: [import]
+    with:
+      source: src
+
+  - id: handoff
+    skill: agentbridge
+    depends_on: [inspect, analyze]
+
+  - id: review
+    approval: Review the handoff Markdown before verifying the final artifact.
+    depends_on: [handoff]
+
+  - id: verify
+    skill: artifact-verification
+    depends_on: [handoff, review]
