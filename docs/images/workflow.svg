@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="424" viewBox="0 0 1140 424" role="img" aria-labelledby="title desc">
+  <title id="title">SkillFlow project handoff</title>
+  <desc id="desc">The planner validates the YAML DAG. Documents are imported, then checked in parallel with source analysis. The two tasks feed a handoff, a review gates verification, and execution state is saved to SQLite.</desc>
+  <defs>
+    <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0v6l6-3z" fill="#52746a"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="424" rx="16" fill="#f5f7f2"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#162d27">
+    <text x="32" y="51" font-size="28" font-weight="700">Project handoff</text>
+    <text x="33" y="76" font-size="15" fill="#4f675e">YAML declaration  →  DAG planner  →  local executor</text>
+    <text x="1106" y="65" text-anchor="end" font-family="Consolas, monospace" fill="#416558" font-size="13">examples/project-handoff.yml</text>
+    <path d="M32 97H1108" stroke="#d2dfd6"/>
+
+    <g fill="none" stroke="#52746a" stroke-width="2" stroke-linecap="round" marker-end="url(#tip)">
+      <path d="M183 216H201V163H225"/>
+      <path d="M183 216H201V265H225"/>
+      <path d="M409 163H427V216H451"/>
+      <path d="M409 265H427V216H451"/>
+      <path d="M609 216H651"/>
+      <path d="M812 216H854"/>
+      <path d="M530 255V321H981V255" stroke-dasharray="5 6"/>
+    </g>
+
+    <g fill="#ffffff" stroke="#acc4b8">
+      <rect x="32" y="177" width="151" height="78" rx="12"/>
+      <rect x="225" y="124" width="184" height="78" rx="12"/>
+      <rect x="225" y="226" width="184" height="78" rx="12"/>
+      <rect x="451" y="177" width="158" height="78" rx="12"/>
+    </g>
+    <rect x="651" y="177" width="161" height="78" rx="12" fill="#fbefdb" stroke="#d9b977"/>
+    <rect x="854" y="177" width="254" height="78" rx="12" fill="#dcece4" stroke="#8eb6a3"/>
+
+    <g font-size="17" font-weight="650">
+      <text x="49" y="207">Import docs</text>
+      <text x="242" y="154">Inspect links</text>
+      <text x="242" y="256">Analyze source</text>
+      <text x="468" y="207">Build handoff</text>
+      <text x="668" y="207">Review draft</text>
+      <text x="873" y="207">Verify final artifact</text>
+    </g>
+    <g font-family="Consolas, monospace" fill="#4b655a" font-size="13">
+      <text x="49" y="231">doc2wiki</text>
+      <text x="242" y="178">wikidoctor</text>
+      <text x="242" y="280">code-analysis</text>
+      <text x="468" y="231">agentbridge</text>
+      <text x="668" y="231" fill="#765620">manual approval</text>
+      <text x="873" y="231">artifact-verification</text>
+    </g>
+    <rect x="701" y="309" width="109" height="24" rx="8" fill="#f5f7f2"/>
+    <text x="756" y="325" text-anchor="middle" fill="#4f675e" font-size="12">Draft artifact</text>
+
+    <rect x="32" y="356" width="1076" height="43" rx="10" fill="#1c3c34"/>
+    <text x="50" y="383" font-size="15" font-weight="650" fill="#f7f9f7">SQLite checkpoint</text>
+    <text x="218" y="383" font-size="14" fill="#d3e2da">Step states, attempts, approval decisions and results</text>
+    <text x="1087" y="383" text-anchor="end" font-family="Consolas, monospace" font-size="13" fill="#d3e2da">status / resume</text>
+  </g>
+</svg>
